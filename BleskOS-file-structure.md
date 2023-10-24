@@ -6,7 +6,7 @@ This file contain script that compile BleskOS to image bleskos.img that can be r
 ### source
 This folder contain all source code of BleskOS.
 
-# Source
+# source
 
 ### bootloader
 This folder contain source code of BleskOS bootloader.
@@ -29,12 +29,12 @@ Linker file.
 ### bleskos.c / bleskos.h
 Main BleskOS file for code in C. Includes all other code in C. Every folder in drivers and libraries folder inculde files include.c and include.h that includes files from that folder. bleskos.c/h includes only these include.c/h files. Exception are programs where are included files by program name like text_editor.c. These files also include other program files from program folder if are present, what is not case of most progams.
 
-# Bootloader
+# source/bootloader
 
 ### bootloader.asm
 This file contain bootloader that is present at start of BleskOS image. Actually it is 5 sectors long. Detail explanation of boot process how bootloader load BleskOS is on Booting of BleskOS.
 
-# Assembly
+# source/assembly
 
 ### bleskos.asm
 Main BleskOS file for code in Assembly. Includes all other code in Assembly, what really mean all other files from this directory. After bootloader loads BleskOS, it jumps execution at start of this file.
@@ -48,7 +48,7 @@ This file do not contain code, but binary values that are used to draw BleskOS b
 ### scalable_font.asm
 This file do not contain code, but binary values that are used to draw BleskOS scalable font. Code for drawing scalable font from values of this file can be founded at source/libraries/drawing/draw_scalable_font.c
 
-# Drivers
+# source/drivers
 
 ### ahci
 This folder contain drivers for AHCI controller.
@@ -86,7 +86,7 @@ This folder contain drivers used on system level such as access to ports, ACPI, 
 ### usb
 This folder contain drivers for USB controllers and devices.
 
-# Libraries
+# source/libraries
 
 ### basic
 This folder contain code for basic things as is math/string methods.
@@ -118,6 +118,6 @@ This folder contain code for decoding sound formats to raw PCM data.
 ### text_formats
 This folder contain code for decoding text formats to 16-bit unicode text.
 
-# Programs
+# source/programs
 
 Folders contains source code of programs.
