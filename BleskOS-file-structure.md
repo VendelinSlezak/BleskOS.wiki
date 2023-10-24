@@ -43,10 +43,10 @@ Main BleskOS file for code in Assembly. Includes all other code in Assembly, wha
 This file contain IDT table and code to make interrupts work.
 
 ### binary_font.asm
-This file do not contain code, but binary values that are used to draw BleskOS binary font. Code for drawing binary font from values of this file can be founded at source/libraries/drawing/draw_binary_font.c
+This file do not contain code, but binary values that are used to draw BleskOS binary font. Code for drawing binary font from values of this file can be founded at [source/libraries/drawing/draw_binary_font.c](https://github.com/VendelinSlezak/BleskOS/blob/master/source/libraries/drawing/draw_binary_font.c)
 
 ### scalable_font.asm
-This file do not contain code, but binary values that are used to draw BleskOS scalable font. Code for drawing scalable font from values of this file can be founded at source/libraries/drawing/draw_scalable_font.c
+This file do not contain code, but binary values that are used to draw BleskOS scalable font. Code for drawing scalable font from values of this file can be founded at [source/libraries/drawing/draw_scalable_font.c](https://github.com/VendelinSlezak/BleskOS/blob/master/source/libraries/drawing/draw_scalable_font.c)
 
 # source/drivers
 
