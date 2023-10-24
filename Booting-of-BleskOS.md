@@ -13,7 +13,7 @@ At boot screen press [a] and then [g] Now you see number of actual mode. Under i
 When you select to boot BleskOS, booting sequence goes as follows:
 - If you selected normal BleskOS boot, as first is called method highest_graphic_mode that finds best VESA graphic mode. This methods also aborts all modes that are wider than best monitor graphic mode given by EDID.
 - Bootloader show „Loading BleskOS...“
-- Bootloader clear memory where is loads data that can be readed only by BIOS interrupts and BleskOS will later read them in C code
+- Bootloader clear memory where is loads data which can be obtained only by BIOS interrupts and BleskOS will later read them in C code
 - Bootloader loads 50 entries of memory map by BIOS interrupt int 15h eax = 0xE820. I have never seen computer with more than 20 entries, so 50 should be more than enough.
 - Bootloader loads monitor EDID information by BIOS interrupt int 15h ax = 0x4F15.
 - Bootloader loads BleskOS code either by BIOS interrupt int 13h ah = 0x42 if we are reading from hard disk/USB emulated as hard disk, or by BIOS interrupt int 13h ah = 0x2 if we are reading from floppy/USB emulated as floppy/optical disk. BleskOS code is loaded at offset 0x10000. Currently ah = 0x2 loads 360 KB and ah = 0x42 loads 384 KB. BleskOS code is written to bleskos image from sector 5.
