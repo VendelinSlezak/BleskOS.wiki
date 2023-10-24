@@ -16,8 +16,8 @@ When you select to boot BleskOS, booting sequence goes as follows:
 - Bootloader clear memory where is loads data which can be obtained only by BIOS interrupts and BleskOS will later read them in C code
 - Bootloader loads 50 entries of memory map by BIOS interrupt int 15h eax = 0xE820. I have never seen computer with more than 20 entries, so 50 should be more than enough.
 - Bootloader loads monitor EDID information by BIOS interrupt int 15h ax = 0x4F15.
-- Bootloader loads BleskOS code either by BIOS interrupt int 13h ah = 0x42 if we are reading from hard disk/USB emulated as hard disk, or by BIOS interrupt int 13h ah = 0x2 if we are reading from floppy/USB emulated as floppy/optical disk. BleskOS code is loaded at offset 0x10000. Currently ah = 0x2 loads 360 KB and ah = 0x42 loads 384 KB. BleskOS code is written to bleskos image from sector 5.
-- Bootloader set VESA mode and load mode informations.
+- Bootloader loads BleskOS code by BIOS interrupt int 13h ah = 0x42 if boot medium is hard disk/USB emulated as hard disk, or by BIOS interrupt int 13h ah = 0x2 if boot medium is floppy/USB emulated as floppy/optical disk. BleskOS code is written to bleskos image from sector 5. BleskOS code is loaded at offset 0x10000.
+- Bootloader set VESA graphic mode and load mode informations.
 - Bootloader load GDT table that allow using max 4 GB of memory
 - Bootloader enter protected mode (32-bit mode)
 - Bootloader sets stack pointer
