@@ -32,7 +32,7 @@ Main BleskOS file for code in C. Includes all other code in C. Every folder in d
 # source/bootloader
 
 ### bootloader.asm
-This file contain bootloader that is present at start of BleskOS image. Actually it is 5 sectors long. Detail explanation of boot process how bootloader load BleskOS is on Booting of BleskOS.
+This file contain bootloader that is present at start of BleskOS image. Currently it is 5 sectors long. Detail explanation of boot process how bootloader load BleskOS is on [Booting of BleskOS](https://github.com/VendelinSlezak/BleskOS/wiki/Booting-of-BleskOS).
 
 # source/assembly
 
