@@ -1,4 +1,6 @@
-This page contains hardware that was tested and proved to be working under BleskOS.
+This page contains hardware that was tested and proven to be working under BleskOS.
+
+Computers mentioned in Desktops and Notebooks categories mean that BleskOS can be successfully booted on them, not that every piece of hardware works properly.
 
 # Desktops
 
