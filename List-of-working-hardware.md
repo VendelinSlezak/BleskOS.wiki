@@ -10,6 +10,8 @@ HP | 3010 MT
 
 Vendor | Type
 --- | ---
+Acer | Aspire E 11
+Acer | MS2255
 ASUS | X53U
 HP | Compaq nc6120
 Lenovo | Thinkcentre A70z
@@ -19,6 +21,8 @@ Lenovo | Thinkcentre A70z
 
 Vendor | Device ID
 --- | ---
+Instant Microelectronics | 0x0300
+KYE Systems | 0x003A
 Lenovo | 0x608D
 Logitech | 0xC05B
 Logitech | 0xC084
