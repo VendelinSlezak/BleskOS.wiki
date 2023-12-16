@@ -40,6 +40,7 @@ SiGma Micro | 0x0002
 
 Vendor | Device ID
 --- | ---
+Maxxter | 0x8363
 MosArt Semiconductor | 0x4101
 
 ## USB mass storage devices
@@ -50,9 +51,9 @@ Emtec | 0x0021
 Lenovo | 0x3815
 MXT | 0x8816
 SanDisk | 0x5567
+Silicon Motion | 0x1000
 
 ## USB hubs
-
 
 Vendor | Device ID
 --- | ---
