@@ -48,6 +48,7 @@ Vendor | Device ID
 --- | ---
 Emtec | 0x0021
 Lenovo | 0x3815
+MXT | 0x8816
 SanDisk | 0x5567
 
 ## USB hubs
