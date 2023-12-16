@@ -1,21 +1,26 @@
 This page contains hardware that was tested and proven to be working under BleskOS.
 
-Computers mentioned in Desktops and Notebooks categories mean that BleskOS can be successfully booted on them, not that every piece of hardware works properly.
+# Computers
 
-# Desktops
+BleskOS was successfully booted on these computers. It do not mean that every piece of hardware from these computers works under BleskOS.
+
+## Desktops
 
 Vendor | Type
 --- | ---
 HP | 3010 MT
 
-# Notebooks
+## Notebooks
 
 Vendor | Type
 --- | ---
 Acer | Aspire E 11
 Acer | MS2255
+ASUS | X51RL
 ASUS | X53U
+Compaq | Armada 1750
 HP | Compaq nc6120
+Lenovo | IdeaPad P500
 Lenovo | Thinkcentre A70z
 
 # USB
@@ -23,6 +28,8 @@ Lenovo | Thinkcentre A70z
 
 Vendor | Device ID
 --- | ---
+0x0000 | 0x3825
+HP | 0x1198
 Instant Microelectronics | 0x0300
 KYE Systems | 0x003A
 Lenovo | 0x608D
