@@ -19,6 +19,7 @@ Acer | MS2255
 ASUS | X51RL
 ASUS | X53U
 Compaq | Armada 1750
+Dell | Vostro 1700
 HP | Compaq nc6120
 Lenovo | IdeaPad P500
 Lenovo | Thinkcentre A70z
