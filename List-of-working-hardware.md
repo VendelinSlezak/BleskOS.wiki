@@ -9,6 +9,7 @@ BleskOS was successfully booted on these computers. It do not mean that every pi
 Vendor | Type
 --- | ---
 HP | 3010 MT
+Packard Bell | iStart MC 5417
 
 ## Notebooks
 
