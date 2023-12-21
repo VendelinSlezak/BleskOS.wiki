@@ -41,6 +41,7 @@ Logitech | 0xC084
 
 Vendor | Device ID
 --- | ---
+HP | 0x0036
 Primax Electronics | 0x0010
 SiGma Micro | 0x0002
 
@@ -56,6 +57,7 @@ MosArt Semiconductor | 0x4101
 Vendor | Device ID
 --- | ---
 Emtec | 0x0021
+JMicron Technology | 0x0578
 Lenovo | 0x3815
 MXT | 0x8816
 SanDisk | 0x5567
