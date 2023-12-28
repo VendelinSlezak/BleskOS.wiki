@@ -73,3 +73,14 @@ Vendor | Device ID
 ATEN International | 0x7000
 Huasheng Electronics | 0x7250
 Intel | 0x0024
+
+# HD Audio codecs
+
+For codecs on this list can BleskOS play audio from speakers.
+
+Vendor | Codec ID
+--- | ---
+Conexant Systems | 0x5066
+Realtek | 0x0269
+Realtek | 0x0283
+Realtek | 0x0888
