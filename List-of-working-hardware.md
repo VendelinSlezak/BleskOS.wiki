@@ -16,10 +16,12 @@ Packard Bell | iStart MC 5417
 Vendor | Type
 --- | ---
 Acer | Aspire E 11
+Acer | Aspire One 522
 Acer | MS2255
 ASUS | X51RL
 ASUS | X53U
 Compaq | Armada 1750
+Compaq | 6910p
 Dell | Vostro 1700
 HP | Compaq nc6120
 Lenovo | IdeaPad P500
