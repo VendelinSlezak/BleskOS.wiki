@@ -76,11 +76,10 @@ Intel | 0x0024
 
 # HD Audio codecs
 
-For codecs on this list can BleskOS play audio from speakers.
-
-Vendor | Codec ID
---- | ---
-Conexant Systems | 0x5066
-Realtek | 0x0269
-Realtek | 0x0283
-Realtek | 0x0888
+Vendor | Codec Number | Output Speaker | Output Stream
+--- | --- | --- | ---
+Conexant Systems | 0x5066 | Working | Working
+Realtek | 0x0269 | Working | Working
+Realtek | 0x0283 | Working | Working, but there are issues with resetting stream
+Realtek | 0x0660 | Working | Working, but there are issues with resetting stream
+Realtek | 0x0888 | Working | Working
