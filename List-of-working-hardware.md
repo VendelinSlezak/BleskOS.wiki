@@ -62,6 +62,7 @@ MosArt Semiconductor | 0x4101
 
 Vendor | Device ID
 --- | ---
+Alcor Micro | 0x6387
 Emtec | 0x0021
 JMicron Technology | 0x0578
 Lenovo | 0x3815
