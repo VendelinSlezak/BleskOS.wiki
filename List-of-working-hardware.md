@@ -34,6 +34,8 @@ Vendor | Device ID
 --- | ---
 0x0000 | 0x3825
 HP | 0x1198
+HP | 0x134A
+HP | 0x154A
 Instant Microelectronics | 0x0300
 KYE Systems | 0x003A
 Lenovo | 0x608D
@@ -45,6 +47,7 @@ Logitech | 0xC084
 Vendor | Device ID
 --- | ---
 HP | 0x0036
+HP | 0x034A
 Primax Electronics | 0x0010
 SiGma Micro | 0x0002
 
