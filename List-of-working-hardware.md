@@ -68,6 +68,8 @@ JMicron Technology | 0x0578
 Lenovo | 0x3815
 MXT | 0x8816
 SanDisk | 0x5567
+SanDisk | 0x5571
+SanDisk | 0x5580
 Silicon Motion | 0x1000
 
 ## USB hubs
