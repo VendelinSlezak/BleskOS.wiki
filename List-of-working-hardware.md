@@ -8,6 +8,7 @@ BleskOS was successfully booted on these computers. It do not mean that every pi
 
 Vendor | Type
 --- | ---
+Dell | Wyse Z90D7 (thin client)
 HP | 3010 MT
 Packard Bell | iStart MC 5417
 
