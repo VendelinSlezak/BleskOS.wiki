@@ -87,6 +87,6 @@ Vendor | Codec Number | Output Speaker | Output Stream
 --- | --- | --- | ---
 Conexant Systems | 0x5066 | Working | Working
 Realtek | 0x0269 | Working | Working
-Realtek | 0x0283 | Working | Working, but there are issues with resetting stream
-Realtek | 0x0660 | Working | Working, but there are issues with resetting stream
+Realtek | 0x0283 | Working | Working
+Realtek | 0x0660 | Working | Working
 Realtek | 0x0888 | Working | Working
