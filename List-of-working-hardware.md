@@ -83,10 +83,11 @@ Intel | 0x0024
 
 # HD Audio codecs
 
-Vendor | Codec Number | Output Speaker | Output Stream
+Vendor | Codec Number | Output Speaker | Output Headphone
 --- | --- | --- | ---
 Conexant Systems | 0x5066 | Working | Working
 Realtek | 0x0269 | Working | Working
 Realtek | 0x0283 | Working | Working
 Realtek | 0x0660 | Working | Working
 Realtek | 0x0888 | Working | Working
+SigmaTel | 0x0022 | Working | Do not have headphone output
