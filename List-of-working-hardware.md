@@ -86,8 +86,8 @@ Intel | 0x0024
 Vendor | Codec Number | Output Speaker | Output Headphone
 --- | --- | --- | ---
 Conexant Systems | 0x5066 | Working | Working
+RedHat | 0x0022 | Working | Do not have headphone output
 Realtek | 0x0269 | Working | Working
 Realtek | 0x0283 | Working | Working
 Realtek | 0x0660 | Working | Working
 Realtek | 0x0888 | Working | Working
-SigmaTel | 0x0022 | Working | Do not have headphone output
